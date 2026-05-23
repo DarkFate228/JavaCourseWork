@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="ru.coursework.montecarlo.GefFigureTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-05-23T17:01:27.861Z" hostname="WIN-4RP618OQCN0" time="0.086">
+  <properties/>
+  <testcase name="containsReturnsFalseForPointInsideCutCircularSegment()" classname="ru.coursework.montecarlo.GefFigureTest" time="0.06"/>
+  <testcase name="exactAreaForDefaultCoordinatesIsCalculatedCorrectly()" classname="ru.coursework.montecarlo.GefFigureTest" time="0.006"/>
+  <testcase name="containsReturnsTrueForPointInsideGefArea()" classname="ru.coursework.montecarlo.GefFigureTest" time="0.003"/>
+  <testcase name="constructorRejectsWrongCircleData()" classname="ru.coursework.montecarlo.GefFigureTest" time="0.006"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

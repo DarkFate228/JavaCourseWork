@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="ru.coursework.montecarlo.MonteCarloEstimatorTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-05-23T17:01:27.960Z" hostname="WIN-4RP618OQCN0" time="0.019">
+  <properties/>
+  <testcase name="runExperimentRejectsNonPositiveIterations()" classname="ru.coursework.montecarlo.MonteCarloEstimatorTest" time="0.005"/>
+  <testcase name="runExperimentReturnsValidResult()" classname="ru.coursework.montecarlo.MonteCarloEstimatorTest" time="0.012"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
